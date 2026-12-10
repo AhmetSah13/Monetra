@@ -104,7 +104,7 @@ The complete rules are in [PROJECT_STATUS](docs/PROJECT_STATUS.md).
 
 ## Setup
 
-Requires Flutter 3.50.2, JDK 17 and the Android SDK (API 37).
+Requires Flutter 3.50.2, JDK 21 and the Android SDK (API 37).
 
 ```sh
 flutter pub get
@@ -150,7 +150,7 @@ files. Update them together with Drift.
 ### Optional Firebase backup
 
 Available in debug builds with a local emulator only. From `firebase/`, with the
-Firebase CLI and Java 21 or later:
+Firebase CLI:
 
 ```sh
 firebase emulators:start --project demo-monetra --only auth,firestore
