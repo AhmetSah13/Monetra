@@ -1,0 +1,29 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    // Everything not matched here is denied.
+    match /users/{uid}/backups/latest {
+      allow read, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(
+          ['createdAt', 'format', 'schema', 'length', 'chunks'])
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.format is int
+        && request.resource.data.schema is int
+        && request.resource.data.length is int
+        && request.resource.data.chunks is int;
+
+      match /chunks/{chunk} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.keys().hasOnly(['data'])
+          && request.resource.data.data is string
+          && request.resource.data.data.size() <= 200000;
+      }
+    }
+  }
+}

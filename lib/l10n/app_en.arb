@@ -1,0 +1,421 @@
+{
+  "@@locale": "en",
+  "appTitle": "Monetra",
+  "navHome": "Home",
+  "navActivity": "Activity",
+  "navPlan": "Plan",
+  "navInsights": "Insights",
+  "navAccounts": "Accounts",
+  "settings": "Settings",
+  "budgets": "Budgets",
+  "savingsGoals": "Savings goals",
+  "recurring": "Recurring",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "continueLabel": "Continue",
+  "done": "Done",
+  "undo": "Undo",
+  "retry": "Try again",
+  "refresh": "Refresh",
+  "seeAll": "See all",
+  "amount": "Amount",
+  "date": "Date",
+  "clearDate": "Remove date",
+  "currency": "Currency",
+  "category": "Category",
+  "account": "Account",
+  "noteOptional": "Note (optional)",
+  "income": "Income",
+  "expense": "Expense",
+  "expenses": "Expenses",
+  "net": "Net",
+  "transfer": "Transfer",
+  "transfers": "Transfers",
+  "all": "All",
+  "from": "From",
+  "to": "To",
+  "invalidAmount": "Enter a valid amount, for example 1250,50",
+  "enterName": "Enter a name",
+  "chooseAccount": "Choose an account",
+  "typeCash": "Cash",
+  "typeBank": "Bank",
+  "typeSavings": "Savings",
+  "catSalary": "Salary",
+  "catFreelance": "Freelance",
+  "catInvestment": "Investment",
+  "catOtherIncome": "Other income",
+  "catGroceries": "Groceries",
+  "catDining": "Dining",
+  "catTransport": "Transport",
+  "catHousing": "Housing",
+  "catUtilities": "Utilities",
+  "catHealth": "Health",
+  "catShopping": "Shopping",
+  "catEntertainment": "Entertainment",
+  "catEducation": "Education",
+  "catOtherExpense": "Other",
+  "errTransferEdit": "Transfers cannot be edited.",
+  "errCategoryType": "Choose a category that matches the type.",
+  "errCurrencyMismatch": "Currency must match the account.",
+  "errTxnMissing": "This transaction no longer exists.",
+  "errSameAccount": "Choose two different accounts.",
+  "errTransferCurrency": "Both accounts must use the same currency.",
+  "errInsufficient": "Insufficient balance in {account}.",
+  "@errInsufficient": {
+    "placeholders": {
+      "account": {
+        "type": "String"
+      }
+    }
+  },
+  "errAmount": "Enter a valid amount greater than zero.",
+  "errAccountMissing": "Account not found.",
+  "errArchived": "Archived accounts are read-only.",
+  "errOverdraw": "You cannot withdraw more than saved.",
+  "errChooseCategory": "Choose a category.",
+  "archiveTitle": "Archive {name}?",
+  "@archiveTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "archiveBody": "Its balance leaves your totals and it becomes read-only. History is kept and you can restore it any time.",
+  "archive": "Archive",
+  "restore": "Restore",
+  "accountNotFound": "Account not found",
+  "mayBeRemoved": "It may have been removed.",
+  "addTransaction": "Add transaction",
+  "archivedReadOnly": "Archived · read-only",
+  "typeBalance": "{type} balance",
+  "@typeBalance": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "history": "History",
+  "noAccountTxns": "No transactions in this account yet.",
+  "addAccount": "Add account",
+  "noAccounts": "No accounts yet",
+  "noAccountsBody": "Add cash, a bank account or savings to get started.",
+  "totalIn": "Total in {code}",
+  "@totalIn": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "active": "Active",
+  "archived": "Archived",
+  "newAccount": "New account",
+  "editAccount": "Edit account",
+  "accountName": "Account name",
+  "openingBalance": "Opening balance",
+  "monthsN": "{n} months",
+  "@monthsN": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "nothingToChart": "Nothing to chart yet",
+  "nothingToChartBody": "Income and expenses in {code} will appear here.",
+  "@nothingToChartBody": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "incomeAndExpenses": "Income and expenses",
+  "monthlyNet": "Monthly net",
+  "spendingByCategory": "Spending by category",
+  "noExpensesPeriod": "No expenses in this period.",
+  "spent": "Spent",
+  "amountOf": "{part} of {total}",
+  "@amountOf": {
+    "placeholders": {
+      "part": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "overBudget": "over budget",
+  "left": "left",
+  "previousMonth": "Previous month",
+  "nextMonth": "Next month",
+  "noBudgets": "No budgets this month",
+  "noBudgetsBody": "Set a spending limit for a category to track it here.",
+  "addBudget": "Add budget",
+  "copyLastMonth": "Copy last month",
+  "newBudget": "New budget",
+  "editBudget": "Edit budget",
+  "monthlyLimit": "Monthly limit",
+  "welcomeTitle": "Your money, in one place",
+  "welcomeBody": "Add your first account, or explore with synthetic demo data.",
+  "createAccount": "Create account",
+  "loadDemo": "Load demo data",
+  "spendingThisMonth": "Spending this month",
+  "noSpendingMonth": "No spending recorded this month.",
+  "noBudgetsMonth": "No budgets set for this month.",
+  "recentActivity": "Recent activity",
+  "noTxnsYet": "No transactions yet.",
+  "totalBalance": "Total balance · {code}",
+  "@totalBalance": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "noGoals": "Save for something",
+  "noGoalsBody": "Create a goal and earmark money towards it.",
+  "addGoal": "Add goal",
+  "goalsHint": "Goals earmark money you already have. They do not change account balances.",
+  "goalReached": "Goal reached",
+  "noTargetDate": "No target date",
+  "byDate": "By {date}",
+  "@byDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "addMoney": "Add money",
+  "withdraw": "Withdraw",
+  "addToGoal": "Add to goal",
+  "add": "Add",
+  "newGoal": "New goal",
+  "editGoal": "Edit goal",
+  "goalName": "Goal name",
+  "targetAmount": "Target amount",
+  "targetDateOptional": "Target date (optional)",
+  "searchHint": "Search notes and categories",
+  "noTxnsTitle": "No transactions yet",
+  "noTxnsBody": "Add your first income or expense.",
+  "noMatch": "Nothing matches",
+  "noMatchBody": "Try another search or filter.",
+  "noActiveAccount": "No active account",
+  "noActiveAccountBody": "Create an account before adding transactions.",
+  "editTransaction": "Edit transaction",
+  "newTransaction": "New transaction",
+  "noOtherAccount": "No other active account uses {code}.",
+  "@noOtherAccount": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteTransferTitle": "Delete transfer?",
+  "deleteTransferBody": "Both sides of this transfer will be removed.",
+  "txnDeleted": "Transaction deleted",
+  "eraseWarning": "All accounts, transactions, budgets and goals on this device will be permanently removed first.",
+  "appearance": "Appearance",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "formats": "Language and formats",
+  "language": "Language",
+  "languageSystem": "Device language",
+  "automatic": "Automatic",
+  "mainCurrency": "Main currency",
+  "numbers": "Numbers",
+  "dates": "Dates",
+  "data": "Data",
+  "demoSubtitle": "Synthetic sample finances",
+  "loadDemoTitle": "Load demo data?",
+  "eraseAll": "Erase all data",
+  "eraseAllTitle": "Erase all data?",
+  "exchangeRates": "Exchange rates",
+  "estimatedTotal": "Estimated total in {code}",
+  "@estimatedTotal": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "estimateNote": "Estimate at current rates, {date}",
+  "@estimateNote": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "staleSuffix": "may be out of date",
+  "excludedNote": "Not included, no rate: {codes}",
+  "@excludedNote": {
+    "placeholders": {
+      "codes": {
+        "type": "String"
+      }
+    }
+  },
+  "rateUnavailable": "No exchange rate available. Connect to the internet and refresh.",
+  "convertedTitle": "All currencies in {code}",
+  "@convertedTitle": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "convertedNote": "Each transaction converted at the rate of its own date. Original amounts are unchanged.",
+  "txnsExcluded": "{n} transactions without a rate are not included.",
+  "@txnsExcluded": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "rateDate": "Rates of {date}",
+  "@rateDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "ratesStale": "These rates are more than four days old.",
+  "ratesOffline": "Could not refresh. Showing saved rates.",
+  "ratesSource": "European Central Bank reference rates via Frankfurter. Published on working days; for information only.",
+  "noRecurring": "Nothing recurring yet",
+  "noRecurringBody": "Add a salary, rent or subscription. Monetra records it when it falls due.",
+  "addRecurring": "Add recurring",
+  "newRecurring": "New recurring transaction",
+  "editRecurring": "Edit recurring transaction",
+  "name": "Name",
+  "repeat": "Repeats",
+  "weekly": "Weekly",
+  "monthly": "Monthly",
+  "yearly": "Yearly",
+  "nextDate": "Next date",
+  "subscription": "Subscription",
+  "subscriptions": "Subscriptions",
+  "perYear": "{amount} per year",
+  "@perYear": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "remindMe": "Remind me on the day",
+  "remindHint": "Around 09:00. The system may deliver it later.",
+  "paused": "Paused",
+  "pausedArchived": "Paused: account archived",
+  "activeRule": "Active",
+  "nextOn": "Next {date}",
+  "@nextOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "recurringHint": "Due transactions are recorded when you open Monetra.",
+  "recordedN": "Recurring transactions recorded: {n}",
+  "@recordedN": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsDenied": "Notifications are turned off for Monetra. Allow them in system settings.",
+  "reminderTitle": "{name} is due today",
+  "@reminderTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderBody": "Open Monetra to record it.",
+  "reminderChannel": "Recurring reminders",
+  "security": "Security",
+  "appLock": "App lock",
+  "appLockHint": "Fingerprint, face or screen lock. Data on the device is not separately encrypted.",
+  "unlock": "Unlock",
+  "unlockReason": "Unlock Monetra",
+  "locked": "Monetra is locked",
+  "authUnavailable": "No fingerprint, face or screen lock is set up. Add one in system settings.",
+  "authLockedOut": "Too many attempts. Try again later.",
+  "authFailed": "Could not verify your identity.",
+  "authCancelled": "Authentication was cancelled.",
+  "reports": "Reports and export",
+  "exportCsv": "Export transactions (CSV)",
+  "exportCsvHint": "Full history in original currencies",
+  "monthlyPdf": "Monthly report (PDF)",
+  "monthlyPdfHint": "One section per currency",
+  "exportFailed": "The report could not be created.",
+  "reportTitle": "Monthly financial report",
+  "reportEmpty": "No activity in this month.",
+  "budgetSummary": "Budget summary",
+  "limit": "Limit",
+  "remaining": "Remaining",
+  "type": "Type",
+  "note": "Note",
+  "transferOut": "Transfer out",
+  "transferIn": "Transfer in",
+  "transferId": "Transfer ID",
+  "reportFooter": "Transfers are excluded. Currencies are never combined.",
+  "backup": "Cloud backup",
+  "backupHint": "Optional, manual backup with Firebase",
+  "backupDisabled": "This build has no Firebase configuration. Everything else works without it.",
+  "email": "Email",
+  "password": "Password",
+  "invalidEmail": "Enter a valid email address",
+  "invalidPassword": "Use at least 6 characters",
+  "signIn": "Sign in",
+  "signUp": "Create account",
+  "signOut": "Sign out",
+  "signedInAs": "Signed in as {email}",
+  "@signedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "signInFailed": "Could not sign in. Check your details and connection.",
+  "backUpNow": "Back up now",
+  "backUpNowHint": "Replaces your previous cloud backup",
+  "restoreBackup": "Restore backup",
+  "restoreHint": "Replaces all financial data on this device",
+  "restoreTitle": "Replace local data?",
+  "restoreBody": "The backup from {date} holds {accounts} accounts and {txns} transactions. It will replace everything on this device.",
+  "@restoreBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "accounts": {
+        "type": "String"
+      },
+      "txns": {
+        "type": "String"
+      }
+    }
+  },
+  "replace": "Replace",
+  "backupDone": "Backup completed",
+  "restoreDone": "Backup restored",
+  "noBackup": "No backup found for this account.",
+  "backupInvalid": "The backup is damaged or from an incompatible version. Nothing was changed.",
+  "cloudFailed": "Could not reach the backup service."
+}
